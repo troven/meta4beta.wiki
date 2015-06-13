@@ -28,4 +28,30 @@ Often times you want to render a list of related items. In this example, we'll u
         ]
      }
 
+Model View
+----------
+
+Each view is bound to a data model. Most views accept the "template" parameter, allow you to use Moustache {{}} syntax to render data. By default, a view uses it's own configuration as it's data model.
+
+    { "id": "views:my_view_2",
+      "widget": "Template",
+      "hello": "Hello World",
+      "template": "{{hello}}"
+    }
+
+CRUD View
+---------
+
+Most applications need to create, read, update & delete (CRUD) data. Meta4 includes a CRUD view that provides the necessary plumbing to make wire-framing simple.
+
+A CRUD view introduces a number of new capabilities. The first, Nested Views, 
+
+    { "id": "views:my_view_2",
+      "widget": "CRUD",
+      "views" {
+        "create": "views:my_view_2/create",
+        "read": "views:my_view_2/read",
+        "update": "views:my_view_2/update"
+     }
+    }
 
