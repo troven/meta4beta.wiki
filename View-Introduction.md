@@ -1,5 +1,5 @@
-Views
------
+Anatomy of a View
+-----------------
 
 A user interface is composed of views. At it's core, a view simply renders some HTML.
 
