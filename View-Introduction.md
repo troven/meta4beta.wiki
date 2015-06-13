@@ -9,3 +9,9 @@ In meta4, a view is mostly described using JSON.
       "widget": "Template",
       "template": "Hello World"
     }
+
+The above snippet creates a unique view [views:my_view] that will be rendered using the
+"Template" widget. The widget simply renders the text "Hello World".
+
+
+
