@@ -62,3 +62,7 @@ A CRUD view introduces a number of new capabilities. The first, Nested Views,
      }
     }
 
+The sub-views are rendered when the related action is triggered. You'll note that the "views" and the "collection" are resolved automatically.
+
+Using the reference approach it's possible to build modular applications, re-use views and collections in multiple places.
+
